@@ -5,3 +5,4 @@ Główne cele:
  - Wizualizacja odczytanych danych na urządzeniach mobilnych z systemem Android
 Dodatkowe Cele:
  - Możliwośc sterowania oświetleniem z poziomu aplikacji
+ - Wyświetlanie powiadomienia w przypadku odczytu wartości poza dopuszczalnym zakresem
