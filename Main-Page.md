@@ -1,6 +1,6 @@
 Programowanie Aplikacji Mobilnych
 
-## Jaja na wodzie
+## H&T - Health and Tasty
 
 Główne cele:
  - Wyświetlanie przepisów złożonych z produktów znajdujących się w naszej lodówce
