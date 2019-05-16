@@ -10,7 +10,7 @@ Główne cele:
 
 Dodatkowe Cele:
  - Tworzenie listy zakupów składającej się z brakujących produktów
- - Możliwość wyszukiwania przepisów wymagająceych konkretnych składników
+ - Możliwość wyszukiwania przepisów wymagających konkretnych składników
 
 Punkty do realizacji:
  - Stworzenie bazy danych przepisów i produktów
