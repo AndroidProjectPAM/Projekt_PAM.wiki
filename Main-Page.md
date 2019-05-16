@@ -1,6 +1,6 @@
 Programowanie Aplikacji Mobilnych
 
-## beSmart 😃 
+## Jaja na wodzie
 
 Główne cele:
  - Wyświetlanie przepisów złożonych z produktów znajdujących się w naszej lodówce
